@@ -8,7 +8,7 @@ IMAGE Img_bk;
 IMAGE Img_logo;
 IMAGE Img_buttons_nor[4];
 IMAGE Img_buttons_pressed[2];
-IMAGE Img_states[2];
+IMAGE Img_states[2]; 
 IMAGE Img_bullets[2];
 IMAGE Img_supplys[2];
 IMAGE Img_plane[2];

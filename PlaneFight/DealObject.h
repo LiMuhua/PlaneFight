@@ -1,4 +1,4 @@
-
+﻿
 #define ENEMYNUMAX 30
 #define SUPPLYNUM 5
 #define BULLETNUM 20

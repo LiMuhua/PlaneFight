@@ -1,4 +1,4 @@
-#include "stdafx.h"
+﻿#include "stdafx.h"
 #include "DealObject.h"
 #include "Tools.h"
 #include "Game.h"
@@ -70,12 +70,3 @@ int main(){
 	closegraph();
 	return 0;
 }
-
-
-
-
-
-
-
-
-
